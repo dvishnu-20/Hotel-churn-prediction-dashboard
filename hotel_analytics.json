@@ -1,0 +1,14 @@
+{
+  "overall_metrics": {
+    "total_bookings": 5000,
+    "total_revenue": 2067370.7961809747,
+    "average_adr": 137.51816733970492,
+    "occupancy_rate": 64.02,
+    "cancellation_rate": 35.980000000000004,
+    "average_lead_time": 48.7834,
+    "average_length_of_stay": 3.0152,
+    "repeat_guest_rate": 2.78,
+    "average_satisfaction": 4.165837441541541
+  },
+  "revenue_by_hotel": {
+    

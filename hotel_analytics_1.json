@@ -1,0 +1,497 @@
+{
+  "overall_metrics": {
+    "total_bookings": 5000,
+    "total_revenue": 2067370.7961809747,
+    "average_adr": 137.51816733970492,
+    "occupancy_rate": 64.02,
+    "cancellation_rate": 35.980000000000004,
+    "average_lead_time": 48.7834,
+    "average_length_of_stay": 3.0152,
+    "repeat_guest_rate": 2.78,
+    "average_satisfaction": 4.165837441541541
+  },
+  "revenue_by_hotel": {
+    "City Hotel": {
+      "total_revenue": 1030715.5079235854,
+      "avg_revenue": 411.6275990110165,
+      "booking_count": 2504,
+      "avg_adr": 139.38175950259597,
+      "avg_nights": 2.9680511182108624,
+      "avg_satisfaction": 4.1687163415710025,
+      "cancellation_rate": 36.781150159744406
+    },
+    "Resort Hotel": {
+      "total_revenue": 1036655.2882573891,
+      "avg_revenue": 415.3266379236334,
+      "booking_count": 2496,
+      "avg_adr": 135.64860212500977,
+      "avg_nights": 3.0625,
+      "avg_satisfaction": 4.162949314268397,
+      "cancellation_rate": 35.17628205128205
+    }
+  },
+  "monthly_trends": {
+    "January": {
+      "revenue": 181808.52,
+      "bookings": 406,
+      "cancellation_rate": 37.68,
+      "avg_adr": 136.87,
+      "avg_satisfaction": 4.16,
+      "avg_churn_risk": 0.15
+    },
+    "February": {
+      "revenue": 174764.39,
+      "bookings": 422,
+      "cancellation_rate": 40.76,
+      "avg_adr": 134.39,
+      "avg_satisfaction": 4.18,
+      "avg_churn_risk": 0.15
+    },
+    "March": {
+      "revenue": 178555.07,
+      "bookings": 407,
+      "cancellation_rate": 37.1,
+      "avg_adr": 140.9,
+      "avg_satisfaction": 4.16,
+      "avg_churn_risk": 0.16
+    },
+    "April": {
+      "revenue": 188820.78,
+      "bookings": 456,
+      "cancellation_rate": 35.31,
+      "avg_adr": 136.65,
+      "avg_satisfaction": 4.21,
+      "avg_churn_risk": 0.15
+    },
+    "May": {
+      "revenue": 171020.33,
+      "bookings": 427,
+      "cancellation_rate": 33.72,
+      "avg_adr": 133.6,
+      "avg_satisfaction": 4.14,
+      "avg_churn_risk": 0.16
+    },
+    "June": {
+      "revenue": 173779.65,
+      "bookings": 409,
+      "cancellation_rate": 37.9,
+      "avg_adr": 142.27,
+      "avg_satisfaction": 4.15,
+      "avg_churn_risk": 0.16
+    },
+    "July": {
+      "revenue": 179537.54,
+      "bookings": 427,
+      "cancellation_rate": 36.3,
+      "avg_adr": 135.81,
+      "avg_satisfaction": 4.16,
+      "avg_churn_risk": 0.16
+    },
+    "August": {
+      "revenue": 167767.53,
+      "bookings": 416,
+      "cancellation_rate": 31.25,
+      "avg_adr": 136.97,
+      "avg_satisfaction": 4.2,
+      "avg_churn_risk": 0.16
+    },
+    "September": {
+      "revenue": 159729.72,
+      "bookings": 394,
+      "cancellation_rate": 32.23,
+      "avg_adr": 141.02,
+      "avg_satisfaction": 4.15,
+      "avg_churn_risk": 0.16
+    },
+    "October": {
+      "revenue": 151602.15,
+      "bookings": 381,
+      "cancellation_rate": 40.16,
+      "avg_adr": 136.43,
+      "avg_satisfaction": 4.16,
+      "avg_churn_risk": 0.16
+    },
+    "November": {
+      "revenue": 173166.49,
+      "bookings": 422,
+      "cancellation_rate": 37.2,
+      "avg_adr": 137.76,
+      "avg_satisfaction": 4.16,
+      "avg_churn_risk": 0.16
+    },
+    "December": {
+      "revenue": 166818.62,
+      "bookings": 433,
+      "cancellation_rate": 32.56,
+      "avg_adr": 138.03,
+      "avg_satisfaction": 4.18,
+      "avg_churn_risk": 0.16
+    }
+  },
+  "market_analysis": {
+    "Complementary": {
+      "revenue": 107705.19,
+      "bookings": 274,
+      "avg_adr": 131.95,
+      "cancellation_rate": 38.32,
+      "avg_satisfaction": 4.2
+    },
+    "Corporate": {
+      "revenue": 163723.07,
+      "bookings": 391,
+      "avg_adr": 138.53,
+      "cancellation_rate": 36.83,
+      "avg_satisfaction": 4.13
+    },
+    "Direct": {
+      "revenue": 248874.12,
+      "bookings": 608,
+      "avg_adr": 138.69,
+      "cancellation_rate": 35.03,
+      "avg_satisfaction": 4.21
+    },
+    "Groups": {
+      "revenue": 160558.46,
+      "bookings": 392,
+      "avg_adr": 136.61,
+      "cancellation_rate": 34.18,
+      "avg_satisfaction": 4.19
+    },
+    "Offline TA/TO": {
+      "revenue": 428452.32,
+      "bookings": 991,
+      "avg_adr": 138.0,
+      "cancellation_rate": 36.02,
+      "avg_satisfaction": 4.16
+    },
+    "Online TA": {
+      "revenue": 958057.63,
+      "bookings": 2344,
+      "avg_adr": 137.65,
+      "cancellation_rate": 36.09,
+      "avg_satisfaction": 4.16
+    }
+  },
+  "country_analysis": {
+    "Portugal": {
+      "revenue": 535549.75,
+      "bookings": 1264,
+      "avg_adr": 138.63,
+      "avg_satisfaction": 4.17
+    },
+    "United Kingdom": {
+      "revenue": 246892.0,
+      "bookings": 612,
+      "avg_adr": 133.52,
+      "avg_satisfaction": 4.19
+    },
+    "France": {
+      "revenue": 207705.91,
+      "bookings": 509,
+      "avg_adr": 136.22,
+      "avg_satisfaction": 4.15
+    },
+    "Spain": {
+      "revenue": 170114.16,
+      "bookings": 385,
+      "avg_adr": 143.51,
+      "avg_satisfaction": 4.13
+    },
+    "Germany": {
+      "revenue": 139305.87,
+      "bookings": 330,
+      "avg_adr": 139.08,
+      "avg_satisfaction": 4.22
+    },
+    "Austria": {
+      "revenue": 135080.14,
+      "bookings": 341,
+      "avg_adr": 135.34,
+      "avg_satisfaction": 4.15
+    },
+    "Switzerland": {
+      "revenue": 132431.83,
+      "bookings": 343,
+      "avg_adr": 136.31,
+      "avg_satisfaction": 4.16
+    },
+    "Italy": {
+      "revenue": 127872.24,
+      "bookings": 318,
+      "avg_adr": 139.42,
+      "avg_satisfaction": 4.12
+    },
+    "Ireland": {
+      "revenue": 89840.83,
+      "bookings": 214,
+      "avg_adr": 137.2,
+      "avg_satisfaction": 4.2
+    },
+    "Brazil": {
+      "revenue": 77855.02,
+      "bookings": 186,
+      "avg_adr": 143.83,
+      "avg_satisfaction": 4.22
+    }
+  },
+  "room_analysis": {
+    "A": {
+      "revenue": 240719.11,
+      "bookings": 582,
+      "avg_adr": 138.53,
+      "cancellation_rate": 36.94,
+      "avg_satisfaction": 4.17
+    },
+    "B": {
+      "revenue": 255406.91,
+      "bookings": 636,
+      "avg_adr": 133.82,
+      "cancellation_rate": 35.22,
+      "avg_satisfaction": 4.15
+    },
+    "C": {
+      "revenue": 263774.68,
+      "bookings": 645,
+      "avg_adr": 139.39,
+      "cancellation_rate": 36.9,
+      "avg_satisfaction": 4.18
+    },
+    "D": {
+      "revenue": 259347.43,
+      "bookings": 635,
+      "avg_adr": 133.47,
+      "cancellation_rate": 35.91,
+      "avg_satisfaction": 4.16
+    },
+    "E": {
+      "revenue": 252301.07,
+      "bookings": 581,
+      "avg_adr": 141.28,
+      "cancellation_rate": 37.52,
+      "avg_satisfaction": 4.17
+    },
+    "F": {
+      "revenue": 261338.02,
+      "bookings": 634,
+      "avg_adr": 137.07,
+      "cancellation_rate": 37.54,
+      "avg_satisfaction": 4.15
+    },
+    "G": {
+      "revenue": 238572.66,
+      "bookings": 608,
+      "avg_adr": 136.11,
+      "cancellation_rate": 32.73,
+      "avg_satisfaction": 4.17
+    },
+    "H": {
+      "revenue": 295910.93,
+      "bookings": 679,
+      "avg_adr": 140.59,
+      "cancellation_rate": 35.2,
+      "avg_satisfaction": 4.17
+    }
+  },
+  "churn_analysis": {
+    "high_risk_customers": 10,
+    "medium_risk_customers": 460,
+    "low_risk_customers": 4530,
+    "average_churn_probability": 0.15705924157770323
+  },
+  "channel_performance": {
+    "Corporate": {
+      "revenue": 112408.83,
+      "bookings": 261,
+      "avg_adr": 142.24,
+      "cancellation_rate": 34.87
+    },
+    "Direct": {
+      "revenue": 296001.1,
+      "bookings": 719,
+      "avg_adr": 139.7,
+      "cancellation_rate": 35.19
+    },
+    "TA/TO": {
+      "revenue": 1658960.87,
+      "bookings": 4020,
+      "avg_adr": 136.82,
+      "cancellation_rate": 36.19
+    }
+  },
+  "demographics": {
+    "average_adults": 2.1618,
+    "average_children": 0.2532,
+    "families_with_children_pct": 20.24,
+    "repeat_guests_pct": 2.78
+  },
+  "time_series": [
+    {
+      "year": 2024,
+      "month": "April",
+      "revenue": 76884.0,
+      "bookings": 191,
+      "avg_adr": 134.35
+    },
+    {
+      "year": 2024,
+      "month": "August",
+      "revenue": 72881.02,
+      "bookings": 172,
+      "avg_adr": 141.03
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "revenue": 68120.42,
+      "bookings": 173,
+      "avg_adr": 134.16
+    },
+    {
+      "year": 2024,
+      "month": "February",
+      "revenue": 66892.29,
+      "bookings": 170,
+      "avg_adr": 133.37
+    },
+    {
+      "year": 2024,
+      "month": "January",
+      "revenue": 67431.34,
+      "bookings": 148,
+      "avg_adr": 135.02
+    },
+    {
+      "year": 2024,
+      "month": "July",
+      "revenue": 73519.53,
+      "bookings": 175,
+      "avg_adr": 140.39
+    },
+    {
+      "year": 2024,
+      "month": "June",
+      "revenue": 73925.44,
+      "bookings": 174,
+      "avg_adr": 139.94
+    },
+    {
+      "year": 2024,
+      "month": "March",
+      "revenue": 74870.84,
+      "bookings": 164,
+      "avg_adr": 140.14
+    },
+    {
+      "year": 2024,
+      "month": "May",
+      "revenue": 73511.46,
+      "bookings": 178,
+      "avg_adr": 138.13
+    },
+    {
+      "year": 2024,
+      "month": "November",
+      "revenue": 70611.67,
+      "bookings": 166,
+      "avg_adr": 138.6
+    },
+    {
+      "year": 2024,
+      "month": "October",
+      "revenue": 60409.58,
+      "bookings": 142,
+      "avg_adr": 141.44
+    },
+    {
+      "year": 2024,
+      "month": "September",
+      "revenue": 58637.52,
+      "bookings": 153,
+      "avg_adr": 134.18
+    },
+    {
+      "year": 2025,
+      "month": "April",
+      "revenue": 54606.97,
+      "bookings": 131,
+      "avg_adr": 140.87
+    },
+    {
+      "year": 2025,
+      "month": "August",
+      "revenue": 44736.77,
+      "bookings": 120,
+      "avg_adr": 129.67
+    },
+    {
+      "year": 2025,
+      "month": "December",
+      "revenue": 53093.1,
+      "bookings": 140,
+      "avg_adr": 137.93
+    },
+    {
+      "year": 2025,
+      "month": "February",
+      "revenue": 55233.18,
+      "bookings": 125,
+      "avg_adr": 140.87
+    },
+    {
+      "year": 2025,
+      "month": "January",
+      "revenue": 61480.8,
+      "bookings": 139,
+      "avg_adr": 143.5
+    },
+    {
+      "year": 2025,
+      "month": "July",
+      "revenue": 58135.9,
+      "bookings": 122,
+      "avg_adr": 134.48
+    },
+    {
+      "year": 2025,
+      "month": "June",
+      "revenue": 56017.4,
+      "bookings": 121,
+      "avg_adr": 150.75
+    },
+    {
+      "year": 2025,
+      "month": "March",
+      "revenue": 53558.89,
+      "bookings": 124,
+      "avg_adr": 141.16
+    },
+    {
+      "year": 2025,
+      "month": "May",
+      "revenue": 40567.31,
+      "bookings": 111,
+      "avg_adr": 136.34
+    },
+    {
+      "year": 2025,
+      "month": "November",
+      "revenue": 53288.91,
+      "bookings": 131,
+      "avg_adr": 139.39
+    },
+    {
+      "year": 2025,
+      "month": "October",
+      "revenue": 48416.84,
+      "bookings": 122,
+      "avg_adr": 136.8
+    },
+    {
+      "year": 2025,
+      "month": "September",
+      "revenue": 45753.54,
+      "bookings": 117,
+      "avg_adr": 137.78
+    }
+  ]
+}
