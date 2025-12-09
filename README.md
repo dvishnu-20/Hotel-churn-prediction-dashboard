@@ -1,48 +1,48 @@
-📊 Hotel Customer Churn Prediction & Business Intelligence Dashboard
+# 📊 Hotel Customer Churn Prediction & Business Intelligence Dashboard
 
-This project focuses on predicting hotel customer churn and providing actionable insights using a Business Intelligence dashboard. The system combines machine learning models, data analytics, and interactive visualizations to help hotel management understand customer behavior, churn drivers, and retention strategies.
+This project predicts **hotel customer churn** and provides interactive **Business Intelligence dashboards** to help hotel management understand customer behavior, identify churn risks, and make data-driven decisions.
 
-🚀 Project Overview
+---
 
-Customer churn is a major challenge for the hotel industry. By analyzing historical booking data and customer behavior, this project:
+## 🚀 Project Overview
 
-Predicts whether a customer is likely to churn
+The goal of this project is to analyze hotel booking data, build a churn prediction model, and visualize key insights.  
+The system includes:
 
-Identifies key factors influencing churn
+- Customer churn prediction using machine learning  
+- BI dashboard created with Python + HTML visualizations  
+- Revenue, booking, and customer trend analytics  
+- Actionable insights for customer retention  
 
-Visualizes customer trends and KPIs
+---
 
-Helps stakeholders take data-driven decisions
+## 🧠 Machine Learning Pipeline
 
-Builds an interactive dashboard for executives and analysts
+1. **Data Loading & Preprocessing**
+   - Handling missing values  
+   - Encoding categorical data  
+   - Feature scaling and transformation  
 
-The goal is to support hotels in improving customer satisfaction, retention, and revenue.
+2. **Feature Engineering**
+   - Stay duration, booking type  
+   - Repeat guest patterns  
+   - Cancellation behavior  
 
-🧠 Machine Learning Workflow
+3. **Model Training**
+   - Logistic Regression  
+   - Random Forest  
+   - XGBoost (optional)
 
-The ML pipeline includes:
+4. **Model Evaluation**
+   - Accuracy  
+   - Precision & Recall  
+   - ROC-AUC Score  
+   - Confusion Matrix  
 
-Data Collection: Hotel booking and customer behavior dataset
+---
 
-Preprocessing: Handling missing values, encoding categories, scaling features
-
-Feature Engineering: Stay duration, booking channels, cancellations, room type, etc.
-
-Model Training: Algorithms such as Logistic Regression, Random Forest, XGBoost
-
-Evaluation Metrics:
-
-Accuracy
-
-Precision & Recall
-
-ROC-AUC
-
-Confusion Matrix
-
-Prediction Output: Churn probability for each customer
-
-📁 Project Structure
+## 📁 Project Structure
+```
 ├── chart_script.py
 ├── chart_script_1.py
 ├── chart_script_2.py
@@ -57,108 +57,80 @@ Prediction Output: Churn probability for each customer
 ├── index.html
 ├── script.py
 └── README.md
+```
 
-📊 Dashboard Features
+---
 
-The interactive BI dashboard provides:
+## 📊 Dashboard Features
 
-⭐ Key Performance Indicators
+### ⭐ KPI Metrics
+- Total customers  
+- Churn rate  
+- Revenue overview  
+- Booking trends  
 
-Churn rate
+### 📈 Visualizations
+- Heatmaps  
+- Seasonal revenue trends  
+- Room category revenue  
+- Customer churn distribution  
+- Correlation between booking behavior and churn  
 
-Average stay duration
+---
 
-Revenue insights
+## 🧰 Technologies Used
 
-Cancellation trends
+- **Python:** Pandas, NumPy, Matplotlib, scikit-learn  
+- **HTML / CSS / JS** for dashboard  
+- **JSON** for transferring analytical output  
+- **VS Code + GitHub** for version control  
 
-📝 Visualizations
+---
 
-Customer churn prediction chart
+## 📂 Dataset Summary
 
-Heatmaps showing correlation patterns
+Dataset includes:
 
-Seasonal and monthly revenue trends
+- Booking channel  
+- Lead time  
+- ADR (Average Daily Rate)  
+- Room type  
+- Customer type (transient, group, etc.)  
+- Special requests  
+- Cancellation history  
+- Reservation status  
 
-Room type distribution
+---
 
-Customer behavior analytics
+## 📌 How to Run the Project
 
-🖥 Technologies Used
-
-Python (Pandas, NumPy, Matplotlib)
-
-Machine Learning (scikit-learn)
-
-HTML / JavaScript for dashboard visualization
-
-JSON data for dynamic rendering
-
-📂 Dataset Description
-
-The dataset includes features like:
-
-Booking channel
-
-Lead time
-
-Number of adults/children
-
-Meal preference
-
-Room type
-
-Previous cancellations
-
-Deposit type
-
-Special requests
-
-ADR (Average Daily Rate)
-
-Customer type
-
-Reservation status
-
-🎯 Project Goals
-
-Build an accurate churn prediction model
-
-Empower decision makers through BI insights
-
-Improve customer retention strategies
-
-Provide a user-friendly, interactive dashboard
-
-📌 How to Run the Project
-
-Clone the repository:
-
+### 1️⃣ Clone the repository
+```bash
 git clone https://github.com/your-username/Hotel-churn-prediction-dashboard.git
+```
 
-
-Install required libraries:
-
+### 2️⃣ Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
-
-Generate analytics and dashboard data:
-
+### 3️⃣ Generate dashboard data
+```bash
 python create_dashboard_data.py
+```
 
+### 4️⃣ Open the dashboard
 
-Open the dashboard:
-
+Simply open:
+```bash
 index.html
+```
 
-📈 Future Enhancements
+---
+### 🔮 Future Enhancements
 
-Deploy the model as a web service
-
-Add real-time data streaming
-
-Integrate Power BI/Tableau dashboards
-
-Build a customer segmentation module
-
-Add interactive ML explainability tools (SHAP)
+- Web deployment (Flask / FastAPI)
+- Real-time churn prediction
+- Power BI / Tableau integration
+- SHAP model explainability
+- Customer segmentation module
